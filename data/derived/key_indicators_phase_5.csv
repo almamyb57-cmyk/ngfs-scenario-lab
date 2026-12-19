@@ -1,0 +1,17 @@
+indicator,unit,value
+World carbon price NZ2050 2030,US$2010/t,183.301552448
+World carbon price NZ2050 2050,US$2010/t,748.8032356000002
+World carbon price Delayed 2035,US$2010/t,76.1927008560636
+World CO2 NZ2050 2030,Mt CO2,27558.948903111
+World CO2 Current Policies 2030,Mt CO2,41368.4941020068
+Warming 2100 Current Policies (median),°C,2.89029750990685
+Warming 2100 NZ2050 (median),°C,1.409318267427295
+France carbon price NZ2050 2030,US$2010/t,246.9821
+France energy CO2 NZ2050 2030,Mt CO2,181.1733
+France energy CO2 NZ2050 2050,Mt CO2,-34.4282
+France GDP transition NZ2050 2050,% vs baseline,-0.426716717190533
+France GDP transition Delayed 2050,% vs baseline,-0.8069458046740641
+France GDP combined NZ2050 2050,% vs baseline,-6.849047006290332
+France GDP physical-only Current Policies 2050,% vs baseline,-9.852474625282204
+France inflation transition Delayed peak,pp,0.266070544719696
+France policy rate transition Delayed peak,pp,0.5099466443061821
